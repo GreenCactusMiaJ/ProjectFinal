@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Dinner calculater</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+ <body>
+  <!--Navigating back to first page-->
+  <nav>
+    <a href="Index.html">Go to Menu Page</a>
+  </nav>
+
+  <main class="firstPage">
+    <h1> Dinner Calculator! </h1>
+
+    <!--Might be changing background for how many people there are or what kind of restaurant they're going to or the money-->
+    <div id="background" class="background"></div>
+
+    <!--My enters and Lists-->
+
+    <section class="allInputs">
+
+    <label for="bill"> Bill Amount: </label>
+    <input
+      type="number"
+      id="bill"
+      class="bill"
+      />
+
+    <label for="people"> People Amount: </label>
+    <input
+      type="number"
+      id="people"
+      class="people"
+      />
+
+      <label for="tip"> Tip Percentage: </label>
+    <input
+      type="text"
+      id="tip"
+      class="tip"
+      list="percents"
+      />
+      <datalist id="percents">
+        <option value="0.15">15%</option>
+        <option value="0.18">18%</option>
+        <option value="0.20">20%</option>
+
+      </datalist>
+
+      <!--Button-->
+      <button id="calculatingButton" type="button"> Calculate Amount Everyone Should Pitch in! </button>
+
+      <label for="bill people tip"> Looky Here: </label>
+
+      <!--Calcuation Output (after you press the button)-->
+      <output
+        type="number"
+        id="totalOutput"
+        class="totalOutput"
+        >
+      </output>
+
+      <p id="messageNoInput" hidden>Not so fast! Aren't you hungry?</p>
+      <p id="byYourself" hidden>What is this, a percentage calculator? Invite some friends!</p>
+
+      </section>
+
+      <figure id="moneyPic" hidden> <img src="images/money.jpg" alt="image of money from publicdomainpictures.net">
+      <figcaption> Money, money, money! You have money!</figcaption></figure>
+
+      <video id="vidOfMe" src="media/miaVideo.mp4" muted controls hidden></video>
+
+      
+
+
+
+
+  </main>
+
+
+
+  <script src="script.js"></script>
+
+  <footer>
+    <p>I hoped you liked the website!</p>
+  </footer>
+ </body>
+ </html>
